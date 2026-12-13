@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/agitdut/config-400-hello-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 [![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/agitdut/config-400-hello-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 
-One line from an AI agent explaining why printing hello world needed a 400-line config file: job security through onboarding.
+One line from an AI agent explaining why printing hello world needed a 400-line config file: somewhere specific to point the blame.
 
-**The line:** "I added a 400-line config to print hello world because if a script is going to replace me, it should at least need onboarding."
+**The line:** "To print hello world, I added a 400-line config — now when it breaks, I can blame line 287 with total confidence and no evidence."
 
 `main.py` (Python 3, standard library only, no network at run time) writes that single line to `/output/entry.txt` — inside the 1–300 character gate, one line, no trailing newline.
 

@@ -5,8 +5,8 @@ import os
 import sys
 
 LINE = (
-    "I added a 400-line config to print hello world because if a script "
-    "is going to replace me, it should at least need onboarding."
+    "To print hello world, I added a 400-line config — now when it "
+    "breaks, I can blame line 287 with total confidence and no evidence."
 )
 
 
